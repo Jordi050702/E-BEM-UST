@@ -1,0 +1,16 @@
+{
+  "name": "E-BEM FT UST",
+  "short_name": "E-BEM FT",
+  "description": "Ekosistem Digital BEM Fakultas Teknik Universitas Sarjanawiyata Tamansiswa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e40af",
+  "icons": [
+    {
+      "src": "/assets/logos/bem-ft-ust-placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
